@@ -76,10 +76,11 @@ if(e?.response?.data?.error){
       />
     </div>
         <div className="bg-white rounded-2xl shadow-xl p-8">
+      
+
+
         <Link to='/'>
-
-
-
+           
         <button
           
             className="flex items-center text-gray-600 hover:text-gray-800 mb-4"
@@ -87,8 +88,8 @@ if(e?.response?.data?.error){
             <ArrowLeft className="w-5 h-5 mr-1" />
             Back to Login
           </button>
-        
         </Link>
+        
           
           <h2 className="text-3xl font-bold text-gray-800 mb-2">Reset Password</h2>
           <p className="text-gray-600 mb-6">Enter your email and new password</p>
